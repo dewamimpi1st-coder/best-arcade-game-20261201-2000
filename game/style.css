@@ -1,0 +1,7 @@
+html, body { margin: 0; padding: 0; background: #050510; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; font-family: "Segoe UI", system-ui, sans-serif; }
+#wrap { text-align: center; }
+#game { display: block; background: #0a0a1e; border: 2px solid #222244; border-radius: 10px;
+  box-shadow: 0 0 60px rgba(80, 60, 255, .35), 0 0 120px rgba(255, 40, 180, .15);
+  cursor: crosshair; max-width: 96vw; max-height: 88vh; }
+#hint { color: #8a8ab0; font-size: 14px; margin-top: 10px; letter-spacing: .3px; }
